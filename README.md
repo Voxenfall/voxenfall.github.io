@@ -6,7 +6,7 @@ This project was generated with a template including simple application launcher
 
 ## Platforms
 
-- `core`: Main module with the application logic shared by all platforms.
+- `core`: Main module with the application logic shared between all platforms.
 - `lwjgl3`: Primary desktop platform using LWJGL3; was called 'desktop' in older docs.
 - `android`: Android mobile platform. Needs Android SDK.
 - `html`: Web platform using GWT and WebGL. Supports only Java projects.
@@ -18,8 +18,8 @@ The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat`
 Useful Gradle tasks and flags:
 
 - `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
+- `--daemon`: when using this flag, Gradle daemon will be used to run chosen tasks.
+- `--offline`: when using this flag, Gradle will use cached dependency archives.
 - `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
 - `android:lint`: performs Android project validation.
 - `build`: builds sources and archives of every project.
@@ -34,9 +34,9 @@ Useful Gradle tasks and flags:
 - `lwjgl3:run`: starts the application.
 - `test`: runs unit tests (if any).
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced by the ID of a specific project.
+For example, `core:clean` removes build folder only for the core project.
 
 ## Web deployment
 
-Every push to `main` builds the GWT web distribution with Java 21 (Temurin) and deploys it to [GitHub Pages](https://chaossmpmc.github.io/Voxenfall/). To build it locally, run `./gradlew html:dist`; the output is in `html/build/dist/`.
+Every push to `main` builds the GWT web distribution with Java 21 (Temurin) and deploys it to [GitHub Pages](https://voxenfall.github.io/). To build it locally, run `./gradlew html:dist`; the output is in `html/build/dist/`.
