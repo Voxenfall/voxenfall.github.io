@@ -2,7 +2,6 @@
 <!DOCTYPE module PUBLIC "-//Google Inc.//DTD Google Web Toolkit 2.11.0//EN" "https://www.gwtproject.org/doctype/2.11.0/gwt-module.dtd">
 <module rename-to="html">
   <!-- Paths to source are relative to this file and separated by slashes ('/'). -->
-    <inherits name="GLTF" />
     <source path="" />
 
 
@@ -12,6 +11,7 @@
 
   <!-- "Inherits" lines are how GWT knows where to look for code and configuration in other projects or libraries. -->
   <inherits name="com.badlogic.gdx.backends.gdx_backends_gwt" />
+  <inherits name="GLTF" />
   <inherits name="com.game.voxenfall.Main" />
 
   <!-- You must change this if you rename packages later, or rename GwtLauncher. -->
