@@ -2,7 +2,7 @@
 <!DOCTYPE module PUBLIC "-//Google Inc.//DTD Google Web Toolkit 2.11.0//EN" "https://www.gwtproject.org/doctype/2.11.0/gwt-module.dtd">
 <module rename-to="html">
   <!-- Paths to source are relative to this file and separated by slashes ('/'). -->
-    <inherits name="net.mgsx.gltf.GLTF" />
+    <inherits name="GLTF" />
     <source path="" />
 
 
